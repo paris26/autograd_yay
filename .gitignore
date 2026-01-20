@@ -1,0 +1,13 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Compiled binaries
+matmul
+*.o
+
+# Python
+__pycache__/
+*.pyc
+
+# Notes/drafts
+Claude.md
